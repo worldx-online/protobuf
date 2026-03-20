@@ -192,6 +192,9 @@ cmake/cmake-build-debug/
 # Common build subdirectories.
 .build/
 _build/
+/build/
+build/
+cmake-build-*/
 
 # Visual Studio 2017
 .vs
